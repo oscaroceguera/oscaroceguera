@@ -6,7 +6,7 @@
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oscaroceguera)
   [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oscaroceguera.github.io)
 
-  **1,036 followers** • **500+ connections** • **Culiacán, Sinaloa, Mexico**
+  **1,044 followers** • **500+ connections** • **Culiacán, Sinaloa, Mexico**
 
 </div>
 
@@ -38,7 +38,7 @@ I'm passionate about creating applications that make people's work easier and mo
 
 </div>
 
-- 🚀 **27 Professional Certifications** including Complete Intro to MCP, AI Agents Fundamentals and Harness Engineering & Agent Orchestration (Master.dev), Claude Code in Action (Anthropic), Microfrontends with React, Next.js and advanced testing
+- 🚀 **28 Professional Certifications** including Engineering Management Fundamentals 101, Complete Intro to MCP, AI Agents Fundamentals and Harness Engineering & Agent Orchestration (Master.dev), Claude Code in Action (Anthropic), Microfrontends with React, Next.js and advanced testing
 - 🤖 **AI/ML Integration**: AI agents and agent orchestration, Claude Code in Action (Anthropic), plus local LLMs with Ollama & LM Studio for practical AI applications
 - 🧪 **Testing Excellence**: Expert-level proficiency in React Testing Library, Jest, and Vitest
 - 🏗️ **Modern Architecture**: Advanced expertise in Microfrontends and Next.js full-stack development
@@ -47,7 +47,7 @@ I'm passionate about creating applications that make people's work easier and mo
 - 📈 **Growing Influence**: 1,000+ LinkedIn followers and 500+ professional connections in the tech community
 - 💡 **Technology Adoption**: Early adopter of modern testing practices and AI-assisted development
 - 🎯 **Fintech Innovation**: Sr. Software Engineer at Clip since Dec 2020, building scalable solutions for thousands of Mexican merchants
-- 💻 **Open Source Activity**: 290+ public repositories and 1,700+ GitHub contributions in the last year
+- 💻 **Open Source Activity**: 290+ public repositories and 2,600+ GitHub contributions in the last year
 - 🎓 **Mentorship Impact**: Actively mentoring developers through Hackademy and community initiatives
 - 🔧 **Technical Leadership**: Driving best practices in testing, architecture, and code quality at enterprise scale
 
@@ -144,7 +144,7 @@ Throughout my career, I've:
 
 ### 📜 Professional Certifications & Continuous Learning
 
-![Certifications](https://img.shields.io/badge/Certifications-27+-success?style=for-the-badge)
+![Certifications](https://img.shields.io/badge/Certifications-28+-success?style=for-the-badge)
 ![Learning](https://img.shields.io/badge/Status-Always%20Learning-blue?style=for-the-badge)
 
 </div>
@@ -176,6 +176,9 @@ Throughout my career, I've:
   - *Scalable frontend architecture patterns*
 - ✅ **Next.js: The Complete Developer's Guide** (2025)
   - *Full-stack React framework mastery*
+
+#### 👥 Engineering Leadership
+- ✅ **Engineering Management Fundamentals 101** (Master.dev, Dec 2026)
 
 #### 🎖️ Professional Certifications
 - ✅ **Certified Mid-Level React Developer** (Certificates.dev, Nov 2025)
@@ -404,7 +407,7 @@ I believe in:
 ![Experience](https://img.shields.io/badge/Experience-8%2B%20Years-blue?style=flat-square)
 ![Followers](https://img.shields.io/badge/LinkedIn%20Followers-1%2C000%2B-0077B5?style=flat-square)
 ![Connections](https://img.shields.io/badge/Connections-500%2B-green?style=flat-square)
-![Certifications](https://img.shields.io/badge/Certifications-27%2B-orange?style=flat-square)
+![Certifications](https://img.shields.io/badge/Certifications-28%2B-orange?style=flat-square)
 ![Location](https://img.shields.io/badge/Location-Culiac%C3%A1n%2C%20Sinaloa%2C%20Mexico-red?style=flat-square)
 
 </div>
