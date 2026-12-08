@@ -23,7 +23,7 @@ This is Oscar Oceguera's GitHub profile repository (`oscaroceguera/oscaroceguera
 - The README is in English. The Spanish testimonial stays as-is, with its English translation.
 - Use only facts from the sources above or given directly by Oscar. Never invent roles, dates, numbers, certifications, or testimonials.
 - When a number changes (followers, certifications, years of experience, repo count), update every place it appears. Counts are repeated in the header, highlights, and Quick Facts badges.
-- The email badge points to `mailto:your.email@example.com`, a placeholder. Don't fill it with a guessed address. Ask Oscar first.
+- The email badge points to `mailto:oscaroceguera@gmail.com`, Oscar's real address (confirmed by Oscar). Don't change it without asking.
 
 ## Checking Changes
 
